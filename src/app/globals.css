@@ -1,0 +1,12 @@
+@import "tailwindcss";
+body {
+  font-family: var(--font-poppins);
+}
+
+
+.navbar {
+  width: 100%;
+  background-color: rgb(255, 255, 255);
+  color: rgb(10, 9, 9);
+  padding: 16px 0;
+}
